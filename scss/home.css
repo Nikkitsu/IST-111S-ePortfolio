@@ -1,0 +1,16 @@
+#home-grid {
+    width: 100%;
+    display: grid;
+    grid-template-areas:
+        ". main header .";
+    grid-template-columns: 1fr 6fr 5fr 1fr;
+}
+
+#home-header {
+    grid-area: header;
+}
+
+
+#about-me {
+    grid-area: main;
+}

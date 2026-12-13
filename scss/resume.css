@@ -1,0 +1,30 @@
+#resume-grid {
+    width: 100%;
+    display: grid;
+    grid-template-areas:
+        ". summary summary ."
+        ". objective studies ."
+        ". experience studies . "
+        ". info info .";
+    grid-template-columns: 1fr 5fr 5fr 1fr;
+}
+
+#summary {
+    grid-area: summary;
+}
+
+#experience {
+    grid-area: experience;
+}
+
+#objective {
+    grid-area: objective;
+}
+
+#studies {
+    grid-area: studies;
+}
+
+#add-info {
+    grid-area: info;
+}
